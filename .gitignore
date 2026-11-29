@@ -30,7 +30,6 @@ pip_install.log
 
 # Frontend dependencies and build output
 node_modules/
-
 /Frontend/.bolt/
 /docs/
 dist/
