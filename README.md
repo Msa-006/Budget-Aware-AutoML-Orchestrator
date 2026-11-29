@@ -3,26 +3,24 @@
 ## Project Introduction
 
 Automated machine-learning searches can improve predictive performance, but
-they also consume computational time and energy. This Capstone project compares
-a FLAML-only Baseline with a proposed FLAML + Optuna approach to study model
-performance and resource trade-offs, including estimated carbon emissions.
+they also consume computational time and energy. Our project, Budget-Aware AutoML Orchestrator, is designed to automate machine learning model selection and hyperparameter optimization under a defined computational budget. It integrates FLAML, Optuna, multi-fidelity evaluation, Pareto-based model selection, and energy and carbon estimation to identify models that balance predictive performance with computational resource efficiency.
 
 ## Project Objectives
 
-- Compare the Baseline and Proposed workflows under configured datasets, seeds
-  and time budgets.
-- Support both classification and regression tasks.
-- Evaluate model performance alongside computational time, energy consumption
-  and estimated carbon emissions.
-- Preserve experiment results for review and reproducibility.
+- Automate machine learning model selection and hyperparameter optimization under a user-defined computational time budget.
+- Support both classification and regression tasks on tabular datasets.
+- Integrate FLAML and Optuna with multi-fidelity evaluation to improve the efficiency of model search.
+- Balance predictive performance with computational resource usage through Pareto-based model selection.
+- Evaluate selected models using validation and held-out test data, while tracking training time, energy consumption and estimated carbon emissions.
+- Maintain experiment results and tracking information for review and reproducibility.
 
 ## Key Features
 
-- Upload CSV datasets, select a target column and preprocess features.
-- Run a FLAML-only Baseline or a Proposed FLAML + Optuna workflow.
-- Use multi-fidelity optimization to evaluate Proposed-mode candidates.
-- Apply Pareto-based selection using validation quality and candidate-stage
-  carbon when a valid emissions factor and comparable measurements are available.
-- Refit selected models and evaluate them on held-out test data.
-- Review experiment results, history, resource measurements and study reports.
-
+- Upload CSV datasets, select a target column and preprocess input features.
+- Configure and run automated machine learning experiments within a specified time budget.
+- Use FLAML for estimator selection and Optuna for hyperparameter optimization.
+- Apply multi-fidelity evaluation to assess and promote promising candidates at different resource levels.
+- Use Pareto-based model selection to balance validation quality and candidate-stage carbon estimates when valid emissions factors and comparable measurements are available.
+- Refit the selected model and evaluate its predictive performance on held-out test data.
+- Monitor training time, energy consumption and estimated carbon emissions.
+- Review experiment results, execution history, resource measurements and study reports.
