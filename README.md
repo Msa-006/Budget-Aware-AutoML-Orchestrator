@@ -26,9 +26,3 @@ performance and resource trade-offs, including estimated carbon emissions.
 - Refit selected models and evaluate them on held-out test data.
 - Review experiment results, history, resource measurements and study reports.
 
-## Technologies Used
-
-- **Frontend:** React, Vite and Material UI.
-- **Backend:** Python, FastAPI and Uvicorn.
-- **Machine learning:** pandas, scikit-learn, FLAML, Optuna, LightGBM, XGBoost
-  and CatBoost.
