@@ -30,6 +30,9 @@ pip_install.log
 
 # Frontend dependencies and build output
 node_modules/
+
+/Frontend/.bolt/
+/docs/
 dist/
 
 # Editor and operating-system files
@@ -45,5 +48,3 @@ reports/*.csv
 /Budget_Aware_AutoML_Complete_Project_Overview.md
 /COMPLETE_PROJECT_TECHNICAL_DOCUMENTATION.md
 
-
-/Frontend/.bolt/
